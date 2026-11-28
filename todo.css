@@ -1,0 +1,25 @@
+:root { --bg:#f3f6f4; --card:#fff; --text:#16231d; --muted:#6b7a72; --accent:#1f8f66; --danger:#c0392b; --line:#dfe7e2; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#121815; --card:#1b2420; --text:#e8f0ec; --muted:#8fa399; --accent:#4cc79a; --danger:#e8695a; --line:#2a3630; }
+}
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font-family: Georgia, "Times New Roman", serif; min-height:100vh; display:flex; justify-content:center; padding:24px 16px; }
+.app { width:100%; max-width:520px; }
+h1 { font-size:2rem; margin:0 0 4px; }
+.sub { color:var(--muted); margin:0 0 20px; font-family:system-ui,sans-serif; font-size:.9rem; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px; }
+.add { display:flex; gap:8px; }
+input[type=text] { flex:1; padding:12px; font-size:1rem; border:1px solid var(--line); border-radius:10px; background:var(--bg); color:var(--text); min-width:0; }
+button { font:inherit; font-family:system-ui,sans-serif; cursor:pointer; border:none; border-radius:10px; padding:10px 14px; background:var(--accent); color:#fff; font-size:.9rem; }
+button.ghost { background:transparent; color:var(--text); border:1px solid var(--line); }
+button.danger { background:transparent; color:var(--danger); border:1px solid var(--danger); }
+button:focus-visible, input:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+ul { list-style:none; padding:0; margin:16px 0 0; }
+li { display:flex; align-items:center; gap:10px; padding:12px 4px; border-bottom:1px solid var(--line); }
+li:last-child { border-bottom:none; }
+li span { flex:1; word-break:break-word; }
+li.done span { text-decoration:line-through; color:var(--muted); }
+li input[type=checkbox] { width:20px; height:20px; accent-color:var(--accent); }
+li input[type=text] { padding:8px; }
+.empty { text-align:center; color:var(--muted); padding:24px 0 8px; font-family:system-ui,sans-serif; }
+.foot { display:flex; justify-content:space-between; align-items:center; margin-top:14px; font-family:system-ui,sans-serif; font-size:.85rem; color:var(--muted); }

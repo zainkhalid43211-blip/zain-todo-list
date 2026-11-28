@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Todo List</title>
+<link rel="stylesheet" href="todo.css">
+</head>
+<body>
+<div class="app">
+  <h1>Todo List</h1>
+  <p class="sub">Add, edit, complete, delete or reset your tasks.</p>
+  <div class="card">
+    <div class="add">
+      <input type="text" id="newTask" placeholder="Write a new task" maxlength="120">
+      <button id="addBtn">Add task</button>
+    </div>
+    <ul id="list"></ul>
+    <div class="foot">
+      <span id="count"></span>
+      <button class="danger" id="resetBtn">Reset list</button>
+    </div>
+  </div>
+</div>
+<script src="todo.js"></script>
+</body>
+</html>
